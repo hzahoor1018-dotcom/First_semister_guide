@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First-Semester Student Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>First-Semester Student Guide</h1>
+    <p>Lecture Notes, Formulas, Worked Examples & Past Papers</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="calculus.html">Calculus</a>
+    <a href="physics.html">Physics</a>
+    <a href="formula.html">Formula Vault</a>
+    <a href="practice.html">Practice Bank</a>
+  </nav>
+
+  <div class="container">
+    <input type="text" id="searchInput" class="search-box" onkeyup="filterCards()" placeholder="Search subjects or topics (e.g., Calculus, Derivatives, Newton)...">
+
+    <div class="grid" id="cardContainer">
+      <div class="card">
+        <h3>📐 Calculus I</h3>
+        <p>Limits, Derivatives, Integration notes and worked examples.</p>
+        <a href="calculus.html" class="btn">Open Calculus</a>
+      </div>
+
+      <div class="card">
+        <h3>⚡ Applied Physics</h3>
+        <p>Kinematics, Newton's Laws, Work & Energy, and Vectors.</p>
+        <a href="physics.html" class="btn">Open Physics</a>
+      </div>
+
+      <div class="card">
+        <h3>📑 Formula Cheat-Sheet</h3>
+        <p>All important math & physics formulas on one quick page.</p>
+        <a href="formula.html" class="btn">View Formulas</a>
+      </div>
+
+      <div class="card">
+        <h3>🧠 Practice Bank</h3>
+        <p>Test yourself with step-by-step hidden solutions.</p>
+        <a href="practice.html" class="btn">Start Practice</a>
+      </div>
+    </div>
+
+   <div class="card" style="margin-top: 25px;">
+      <h3>📥 Downloadable Past Papers & Formula Sheets</h3>
+      <ul style="margin-left: 20px; margin-top: 10px; line-height: 2;">
+        <li><a href="resources/calculus-past-paper.pdf" target="_blank">Calculus I Solved Past Paper (PDF)</a></li>
+        <li><a href="resources/physics-past-paper.pdf" target="_blank">Applied Physics Solved Past Paper (PDF)</a></li>
+        <li><a href="resources/formula-cheat-sheet.pdf" target="_blank">Master Formula Cheat-Sheet (PDF)</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>Built for First-Semester Students | Free Study Resource</p>
+  </footer>
+
+  <script>
+    function filterCards() {
+      let input = document.getElementById('searchInput').value.toLowerCase();
+      let cards = document.getElementsByClassName('card');
+      for (let i = 0; i < cards.length; i++) {
+        let text = cards[i].innerText.toLowerCase();
+        cards[i].style.display = text.includes(input) ? "" : "none";
+      }
+    }
+  </script>
+
+</body>
+</html>

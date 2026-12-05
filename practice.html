@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice Bank - Student Guide</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://jsdelivr.net">
+  <script defer src="https://jsdelivr.net"></script>
+  <script defer src="https://jsdelivr.net" onload="renderMathInElement(document.body);"></script>
+</head>
+<body>
+
+  <header>
+    <h1>🧠 Practice Bank</h1>
+    <p>Solve first, then click "Show Solution" to check your answer</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="calculus.html">Calculus</a>
+    <a href="physics.html">Physics</a>
+    <a href="formula.html">Formula Vault</a>
+    <a href="practice.html">Practice Bank</a>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <h3>Problem 1 (Calculus)</h3>
+      <p>Find the derivative of \( y = 5x^3 - 2x + 9 \).</p>
+      <button class="btn" onclick="toggleSolution('sol1')">Show Solution</button>
+      <div id="sol1" class="solution">
+        <b>Answer:</b> \( \frac{dy}{dx} = 15x^2 - 2 \)
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Problem 2 (Physics)</h3>
+      <p>A ball of mass \( 2\text{ kg} \) is moving at \( 5\text{ m/s} \). Calculate its Kinetic Energy.</p>
+      <button class="btn" onclick="toggleSolution('sol2')">Show Solution</button>
+      <div id="sol2" class="solution">
+        <b>Answer:</b> \( KE = \frac{1}{2}(2)(5)^2 = 25\text{ Joules} \)
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p><a href="index.html">← Back to Home</a></p>
+  </footer>
+
+  <script>
+    function toggleSolution(id) {
+      let el = document.getElementById(id);
+      el.style.display = (el.style.display === "block") ? "none" : "block";
+    }
+  </script>
+
+</body>
+</html>
